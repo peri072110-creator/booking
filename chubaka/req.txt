@@ -1,0 +1,12 @@
+asgiref==3.11.0
+Django==6.0.1
+django-modeltranslation==0.19.19
+django-phonenumber-field==8.4.0
+djangorestframework==3.16.1
+gunicorn==24.1.1
+packaging==26.0
+phonenumbers==9.0.21
+pillow==12.1.0
+python-dotenv==1.2.1
+sqlparse==0.5.5
+typing_extensions==4.15.0
